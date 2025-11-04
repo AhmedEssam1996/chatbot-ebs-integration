@@ -1,0 +1,277 @@
+{
+	"info": {
+		"_postman_id": "bb667ded-6c4e-4f0d-883f-c227f097014a",
+		"name": "BTQ EBS",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "6612283"
+	},
+	"item": [
+		{
+			"name": "GetEmployeeAbsenceHistoryAsync",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "apiCode",
+						"value": "SS1",
+						"type": "text"
+					},
+					{
+						"key": "appVersion",
+						"value": "3.6.0",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "https://demo.zone.net.sa:5000/stgapi2/Employee/U2hrd2hrYUhORGkxQkpuNlVPUGtZZ1FFNlJYdGhteEtUaVVGZjZYK1c5M01RYVNUNGF6a2hnPT0_A/Dashboards/DASHBOARD_ABSENCE_HISTORY",
+					"protocol": "https",
+					"host": [
+						"demo",
+						"zone",
+						"net",
+						"sa"
+					],
+					"port": "5000",
+					"path": [
+						"stgapi2",
+						"Employee",
+						"U2hrd2hrYUhORGkxQkpuNlVPUGtZZ1FFNlJYdGhteEtUaVVGZjZYK1c5M01RYVNUNGF6a2hnPT0_A",
+						"Dashboards",
+						"DASHBOARD_ABSENCE_HISTORY"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DASHBOARD_ACCRUAL_BALANCES",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "apiCode",
+						"value": "SS1",
+						"type": "text"
+					},
+					{
+						"key": "appVersion",
+						"value": "3.6.0",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "https://demo.zone.net.sa:5000/stgapi2/Employee/U2hrd2hrYUhORGkxQkpuNlVPUGtZZ1FFNlJYdGhteEtUaVVGZjZYK1c5M01RYVNUNGF6a2hnPT0_A/Dashboards/DASHBOARD_ACCRUAL_BALANCES",
+					"protocol": "https",
+					"host": [
+						"demo",
+						"zone",
+						"net",
+						"sa"
+					],
+					"port": "5000",
+					"path": [
+						"stgapi2",
+						"Employee",
+						"U2hrd2hrYUhORGkxQkpuNlVPUGtZZ1FFNlJYdGhteEtUaVVGZjZYK1c5M01RYVNUNGF6a2hnPT0_A",
+						"Dashboards",
+						"DASHBOARD_ACCRUAL_BALANCES"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GetEmployeeSubordinatesAsync",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "apiCode",
+						"value": "SS1",
+						"type": "text"
+					},
+					{
+						"key": "appVersion",
+						"value": "3.6.0",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "https://demo.zone.net.sa:5000/stgapi2/Employee/Q1NROWFjZUFiYkZwVlAxYWRQRUR0WDAvcUVhTFlKc3FjNUJQa0VxdlFCT3ZrRFBYOGNtS3lBPT0_A/subordinates",
+					"protocol": "https",
+					"host": [
+						"demo",
+						"zone",
+						"net",
+						"sa"
+					],
+					"port": "5000",
+					"path": [
+						"stgapi2",
+						"Employee",
+						"Q1NROWFjZUFiYkZwVlAxYWRQRUR0WDAvcUVhTFlKc3FjNUJQa0VxdlFCT3ZrRFBYOGNtS3lBPT0_A",
+						"subordinates"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Purchasing",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "apiCode",
+						"value": "SS1",
+						"type": "text"
+					},
+					{
+						"key": "appVersion",
+						"value": "3.6.0",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "https://demo.zone.net.sa:5000/stgapi4/Employee/RWlic1o1ZVRxc3hLRGRJa0ZvMjRJZmNkOTkyTURqWlUxUnc1cUhWcEdsK1V3MHljZjBwMHNRPT0_A/Purchasing/PO",
+					"protocol": "https",
+					"host": [
+						"demo",
+						"zone",
+						"net",
+						"sa"
+					],
+					"port": "5000",
+					"path": [
+						"stgapi4",
+						"Employee",
+						"RWlic1o1ZVRxc3hLRGRJa0ZvMjRJZmNkOTkyTURqWlUxUnc1cUhWcEdsK1V3MHljZjBwMHNRPT0_A",
+						"Purchasing",
+						"PO"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "WorkItems",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "apiCode",
+						"value": "SS1",
+						"type": "text"
+					},
+					{
+						"key": "appVersion",
+						"value": "3.6.0",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "https://demo.zone.net.sa:5000/stgapi4/Employee/RWlic1o1ZVRxc3hLRGRJa0ZvMjRJZmNkOTkyTURqWlUxUnc1cUhWcEdsK1V3MHljZjBwMHNRPT0_A/Purchasing/PO",
+					"protocol": "https",
+					"host": [
+						"demo",
+						"zone",
+						"net",
+						"sa"
+					],
+					"port": "5000",
+					"path": [
+						"stgapi4",
+						"Employee",
+						"RWlic1o1ZVRxc3hLRGRJa0ZvMjRJZmNkOTkyTURqWlUxUnc1cUhWcEdsK1V3MHljZjBwMHNRPT0_A",
+						"Purchasing",
+						"PO"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "SubmitAbsence",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "apiCode",
+						"value": "SS1",
+						"type": "text"
+					},
+					{
+						"key": "appVersion",
+						"value": "3.6.0",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"selfServiceRequestID\": \"dc8ec726-6e67-4e5d-9cca-32d52f64bd63\",\r\n    \"selfServiceID\": \"XXX_ABS_CREATE_DECREE\",\r\n    \"instructionMessage\": \"\",\r\n    \"pledgeMessage\": \"\",\r\n    \"pledgeUrl\": \"\",\r\n    \"pledgeTitle\": \"\",\r\n    \"pledgeRequired\": false,\r\n    \"action\": 1,\r\n    \"transactionID\": -1,\r\n    \"notificationID\": -1,\r\n    \"requestFields\": {\r\n        \"PEI_INFORMATION28\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION28\",\r\n            \"fieldName\": \"DUMMY\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"20250930132349410\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION1\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION1\",\r\n            \"fieldName\": \"Absence Type\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"65\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION23\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION23\",\r\n            \"fieldName\": \"Absence Reason\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION5\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION5\",\r\n            \"fieldName\": \"Start Date\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"2025/09/30 00:00:00\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION6\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION6\",\r\n            \"fieldName\": \"Start Time\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION9\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION9\",\r\n            \"fieldName\": \"Absence Days\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"1\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION20\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION20\",\r\n            \"fieldName\": \"External Days\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"0\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION10\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION10\",\r\n            \"fieldName\": \"Absence Hours\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION7\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION7\",\r\n            \"fieldName\": \"End Date\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"2025/09/30 00:00:00\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION8\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION8\",\r\n            \"fieldName\": \"End Time\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION2\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION2\",\r\n            \"fieldName\": \"Compensation Ticket ?\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION11\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION11\",\r\n            \"fieldName\": \"Replaced By\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"382\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION21\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION21\",\r\n            \"fieldName\": \"Qualification Name\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION3\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION3\",\r\n            \"fieldName\": \"Destination Direction 1\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION4\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION4\",\r\n            \"fieldName\": \"Destination Direction 2\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION19\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION19\",\r\n            \"fieldName\": \"Destination Direction 3\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION22\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION22\",\r\n            \"fieldName\": \"Destination Direction 4\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION29\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION29\",\r\n            \"fieldName\": \"Date of incident\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION17\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION17\",\r\n            \"fieldName\": \"Authorized Person\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION18\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION18\",\r\n            \"fieldName\": \"Authorized Person Job\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION15\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION15\",\r\n            \"fieldName\": \"Out Number\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION16\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION16\",\r\n            \"fieldName\": \"Out Date\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION12\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION12\",\r\n            \"fieldName\": \"Comment 1\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION14\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION14\",\r\n            \"fieldName\": \"Comment 2\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION24\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION24\",\r\n            \"fieldName\": \"advance payment ?\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"N\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION13\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION13\",\r\n            \"fieldName\": \"Days From Previous Accrual\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION27\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION27\",\r\n            \"fieldName\": \"Admin Comm. Integration?\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"Y\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION30\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION30\",\r\n            \"fieldName\": \"Deduct from the salary\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"N\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION50\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION50\",\r\n            \"fieldName\": \"Budget Number\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION49\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION49\",\r\n            \"fieldName\": \"Custody Budget Number\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION40\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION40\",\r\n            \"fieldName\": \"Test\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        },\r\n        \"PEI_INFORMATION61\": {\r\n            \"fieldSequence\": 0,\r\n            \"fieldCode\": \"PEI_INFORMATION61\",\r\n            \"fieldName\": \"Context Name\",\r\n            \"fieldValue\": {\r\n                \"listCode\": \"\",\r\n                \"listDescription\": \"\",\r\n                \"listAdditionalDescription\": \"\"\r\n            }\r\n        }\r\n    },\r\n    \"requestAttachments\": [],\r\n    \"syncFieldCode\": \"\",\r\n    \"processAttachments\": true,\r\n    \"validateOnly\": true\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://demo.zone.net.sa:5000/stgapi2/Employee/U2hrd2hrYUhORGkxQkpuNlVPUGtZZ1FFNlJYdGhteEtUaVVGZjZYK1c5M01RYVNUNGF6a2hnPT0_A/SelfService/XXX_ABS_CREATE_DECREE",
+					"protocol": "https",
+					"host": [
+						"demo",
+						"zone",
+						"net",
+						"sa"
+					],
+					"port": "5000",
+					"path": [
+						"stgapi2",
+						"Employee",
+						"U2hrd2hrYUhORGkxQkpuNlVPUGtZZ1FFNlJYdGhteEtUaVVGZjZYK1c5M01RYVNUNGF6a2hnPT0_A",
+						"SelfService",
+						"XXX_ABS_CREATE_DECREE"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"auth": {
+		"type": "bearer",
+		"bearer": [
+			{
+				"key": "token",
+				"value": "6830FA561B8720558B614D636F59F25A62739A3DF0F8730892AE4A4D8BC44985",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	]
+}
